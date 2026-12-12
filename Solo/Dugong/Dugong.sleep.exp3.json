@@ -1,0 +1,1 @@
+{"Type":"Live2D Expression","FadeInTime":0.35,"FadeOutTime":0.2,"Parameters":[{"Id":"ParamSealBlink","Value":1,"Blend":"Overwrite"},{"Id":"ParamSealNod","Value":0.68,"Blend":"Overwrite"},{"Id":"ParamSealTail","Value":0.4,"Blend":"Overwrite"}]}

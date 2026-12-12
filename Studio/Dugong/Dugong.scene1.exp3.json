@@ -1,0 +1,12 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.18,
+  "FadeOutTime": 0.18,
+  "Parameters": [
+    {
+      "Id": "ParamScene",
+      "Value": 1,
+      "Blend": "Overwrite"
+    }
+  ]
+}

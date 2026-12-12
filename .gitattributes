@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json -text
+*.moc3 binary
+*.png binary
+*.jpg binary

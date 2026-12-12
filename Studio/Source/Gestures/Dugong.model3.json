@@ -1,0 +1,90 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Dugong.moc3",
+    "Textures": [
+      "Dugong.2048/texture_00.png"
+    ],
+    "Physics": "Dugong.physics3.json",
+    "DisplayInfo": "Dugong.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "微笑",
+        "File": "Dugong.smile.exp3.json"
+      },
+      {
+        "Name": "严肃",
+        "File": "Dugong.serious.exp3.json"
+      },
+      {
+        "Name": "疑惑",
+        "File": "Dugong.question.exp3.json"
+      },
+      {
+        "Name": "无语",
+        "File": "Dugong.speechless.exp3.json"
+      },
+      {
+        "Name": "惊讶",
+        "File": "Dugong.surprise.exp3.json"
+      },
+      {
+        "Name": "眨单眼",
+        "File": "Dugong.wink.exp3.json"
+      },
+      {
+        "Name": "质疑",
+        "File": "Dugong.doubt.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "Dugong.idle.motion3.json"
+        }
+      ],
+      "Blink": [
+        {
+          "File": "Dugong.blink.motion3.json"
+        }
+      ],
+      "Nod": [
+        {
+          "File": "Dugong.nod.motion3.json"
+        }
+      ],
+      "Shake": [
+        {
+          "File": "Dugong.shake.motion3.json"
+        }
+      ],
+      "Talk": [
+        {
+          "File": "Dugong.talk.motion3.json"
+        }
+      ],
+      "Demo": [
+        {
+          "File": "Dugong.demo.motion3.json"
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

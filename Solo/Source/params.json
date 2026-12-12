@@ -1,0 +1,696 @@
+{
+  "ParamAngleX": {
+    "min": -45,
+    "max": 45,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 151.8,
+      "ArtMeshMouthOpen": 151.9,
+      "ArtMeshNose": 177.9,
+      "ArtMeshEyebrowR": 165.5,
+      "ArtMeshEyeCloseR": 161.6,
+      "ArtMeshEyelashR": 162.5,
+      "ArtMeshEyebrowL": 165.3,
+      "ArtMeshEyeCloseL": 161.5,
+      "ArtMeshEyelashL": 162.3,
+      "ArtMeshFrontHair": 157.4,
+      "ArtMeshFace": 170.4
+    }
+  },
+  "ParamAngleY": {
+    "min": -30,
+    "max": 30,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 90.8,
+      "ArtMeshMouthOpen": 90.8,
+      "ArtMeshNose": 102.9,
+      "ArtMeshEyebrowR": 86,
+      "ArtMeshEyeCloseR": 85.2,
+      "ArtMeshEyelashR": 85.5,
+      "ArtMeshEyebrowL": 86.1,
+      "ArtMeshEyeCloseL": 85.4,
+      "ArtMeshEyelashL": 85.7,
+      "ArtMeshFrontHair": 65.6,
+      "ArtMeshFace": 85.4
+    }
+  },
+  "ParamAngleZ": {
+    "min": -30,
+    "max": 30,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 18.5,
+      "ArtMeshMouthOpen": 17.5,
+      "ArtMeshNose": 94.4,
+      "ArtMeshEyebrowR": 188.6,
+      "ArtMeshEyeCloseR": 144.9,
+      "ArtMeshEyelashR": 153.5,
+      "ArtMeshEyebrowL": 187.8,
+      "ArtMeshEyeCloseL": 143.9,
+      "ArtMeshEyelashL": 152.6,
+      "ArtMeshFrontHair": 329.6,
+      "ArtMeshFace": 330.2
+    }
+  },
+  "ParamBodyAngleX": {
+    "min": -10,
+    "max": 10,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 26.4,
+      "ArtMeshMouthOpen": 26.5,
+      "ArtMeshNose": 14.4,
+      "ArtMeshEyebrowR": 18.2,
+      "ArtMeshEyeCloseR": 19.4,
+      "ArtMeshEyelashR": 20.3,
+      "ArtMeshEyebrowL": 17.7,
+      "ArtMeshEyeCloseL": 18.9,
+      "ArtMeshEyelashL": 19.9,
+      "ArtMeshFrontHair": 41.9,
+      "ArtMeshFace": 40.8,
+      "ArtMeshTopwear": 27.2,
+      "ArtMeshHandwearR": 34.9,
+      "ArtMeshHandwearL": 34.9,
+      "ArtMeshUpperL": 19,
+      "ArtMeshUpperR": 19,
+      "ArtMeshSeal": 8.2,
+      "ArtMeshSealEye1": 5.5,
+      "ArtMeshSealLid1": 5.3,
+      "ArtMeshSealEye2": 4.7,
+      "ArtMeshSealLid2": 4.6,
+      "ArtMeshPalm": 16.2,
+      "ArtMeshHugL": 17,
+      "ArtMeshPoint": 16.8,
+      "ArtMeshHugR": 16.1
+    }
+  },
+  "ParamBodyAngleY": {
+    "min": -10,
+    "max": 10,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 3.8,
+      "ArtMeshMouthOpen": 3.8,
+      "ArtMeshNose": 3.8,
+      "ArtMeshEyebrowR": 3.8,
+      "ArtMeshEyeCloseR": 3.8,
+      "ArtMeshEyelashR": 3.8,
+      "ArtMeshEyebrowL": 3.8,
+      "ArtMeshEyeCloseL": 3.8,
+      "ArtMeshEyelashL": 3.8,
+      "ArtMeshFrontHair": 3.8,
+      "ArtMeshFace": 3.8,
+      "ArtMeshTopwear": 5.3,
+      "ArtMeshHandwearR": 0.8,
+      "ArtMeshHandwearL": 0.8,
+      "ArtMeshUpperL": 1,
+      "ArtMeshUpperR": 1,
+      "ArtMeshSeal": 3.7,
+      "ArtMeshSealEye1": 2.4,
+      "ArtMeshSealLid1": 2.4,
+      "ArtMeshSealEye2": 2.2,
+      "ArtMeshSealLid2": 2.1,
+      "ArtMeshPalm": 0.8,
+      "ArtMeshHugL": 0.3,
+      "ArtMeshPoint": 0.4,
+      "ArtMeshHugR": 0.3
+    }
+  },
+  "ParamBodyAngleZ": {
+    "min": -10,
+    "max": 10,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 11.3,
+      "ArtMeshMouthOpen": 11.3,
+      "ArtMeshNose": 17.5,
+      "ArtMeshEyebrowR": 22.7,
+      "ArtMeshEyeCloseR": 19.5,
+      "ArtMeshEyelashR": 20.1,
+      "ArtMeshEyebrowL": 22.7,
+      "ArtMeshEyeCloseL": 19.5,
+      "ArtMeshEyelashL": 20.1,
+      "ArtMeshFrontHair": 33.2,
+      "ArtMeshFace": 32.6,
+      "ArtMeshTopwear": 16.1,
+      "ArtMeshHandwearR": 1.1,
+      "ArtMeshHandwearL": 1.1,
+      "ArtMeshUpperL": 1.2,
+      "ArtMeshUpperR": 1.2,
+      "ArtMeshSeal": 11.3,
+      "ArtMeshSealEye1": 7.5,
+      "ArtMeshSealLid1": 7.3,
+      "ArtMeshSealEye2": 6.7,
+      "ArtMeshSealLid2": 6.5,
+      "ArtMeshPalm": 0.4,
+      "ArtMeshHugL": 0.2,
+      "ArtMeshPoint": 0.2,
+      "ArtMeshHugR": 0.1
+    }
+  },
+  "ParamBodyLean": {
+    "min": -10,
+    "max": 10,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 68.8,
+      "ArtMeshMouthOpen": 68.9,
+      "ArtMeshNose": 68.9,
+      "ArtMeshEyebrowR": 59.3,
+      "ArtMeshEyeCloseR": 60.1,
+      "ArtMeshEyelashR": 60.2,
+      "ArtMeshEyebrowL": 59.4,
+      "ArtMeshEyeCloseL": 60.2,
+      "ArtMeshEyelashL": 60.2,
+      "ArtMeshFrontHair": 44,
+      "ArtMeshFace": 64.5,
+      "ArtMeshTopwear": 56.4,
+      "ArtMeshHandwearR": 44.3,
+      "ArtMeshHandwearL": 44.2,
+      "ArtMeshUpperL": 19.3,
+      "ArtMeshUpperR": 19.4,
+      "ArtMeshSeal": 48.1,
+      "ArtMeshSealEye1": 35.3,
+      "ArtMeshSealLid1": 33.7,
+      "ArtMeshSealEye2": 30.4,
+      "ArtMeshSealLid2": 29.4,
+      "ArtMeshPalm": 22.3,
+      "ArtMeshHugL": 17.2,
+      "ArtMeshPoint": 22.5,
+      "ArtMeshHugR": 15.7
+    }
+  },
+  "ParamProportion": {
+    "min": -10,
+    "max": 10,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 24.1,
+      "ArtMeshMouthOpen": 24.2,
+      "ArtMeshNose": 15.2,
+      "ArtMeshEyebrowR": 11.9,
+      "ArtMeshEyeCloseR": 13.4,
+      "ArtMeshEyelashR": 14,
+      "ArtMeshEyebrowL": 12.8,
+      "ArtMeshEyeCloseL": 14,
+      "ArtMeshEyelashL": 14.7,
+      "ArtMeshFrontHair": 26.8,
+      "ArtMeshFace": 33.7,
+      "ArtMeshTopwear": 24.7,
+      "ArtMeshHandwearR": 4.9,
+      "ArtMeshHandwearL": 4.9,
+      "ArtMeshUpperL": 5.6,
+      "ArtMeshUpperR": 5.6,
+      "ArtMeshSeal": 12.5,
+      "ArtMeshSealEye1": 8.3,
+      "ArtMeshSealLid1": 8.1,
+      "ArtMeshSealEye2": 7.3,
+      "ArtMeshSealLid2": 7.1,
+      "ArtMeshPalm": 9.4,
+      "ArtMeshHugL": 1.5,
+      "ArtMeshPoint": 4.7,
+      "ArtMeshHugR": 1.1
+    }
+  },
+  "ParamEyeLOpen": {
+    "min": 0,
+    "max": 1,
+    "def": 1,
+    "changes": {
+      "ArtMeshEyebrowL": 2.6,
+      "ArtMeshEyeCloseL": 0,
+      "ArtMeshEyelashL": 22.6
+    }
+  },
+  "ParamEyeROpen": {
+    "min": 0,
+    "max": 1,
+    "def": 1,
+    "changes": {
+      "ArtMeshEyebrowR": 2.6,
+      "ArtMeshEyeCloseR": 0,
+      "ArtMeshEyelashR": 22.6
+    }
+  },
+  "ParamEyeBallX": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamEyeBallY": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamEyeBallForm": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamBrowLY": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowL": 23.5
+    }
+  },
+  "ParamBrowRY": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowR": 23.5
+    }
+  },
+  "ParamMouthForm": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 9.5,
+      "ArtMeshMouthOpen": 10.5
+    }
+  },
+  "ParamMouthOpenY": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 0,
+      "ArtMeshMouthOpen": 48,
+      "ArtMeshNose": 1,
+      "ArtMeshFace": 12.7
+    }
+  },
+  "ParamBreath": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 8.1,
+      "ArtMeshMouthOpen": 8.1,
+      "ArtMeshNose": 8.1,
+      "ArtMeshEyebrowR": 8.1,
+      "ArtMeshEyeCloseR": 8.1,
+      "ArtMeshEyelashR": 8.1,
+      "ArtMeshEyebrowL": 8.1,
+      "ArtMeshEyeCloseL": 8.1,
+      "ArtMeshEyelashL": 8.1,
+      "ArtMeshFrontHair": 8.1,
+      "ArtMeshFace": 8.1,
+      "ArtMeshTopwear": 8.5,
+      "ArtMeshHandwearR": 0.9,
+      "ArtMeshHandwearL": 0.9,
+      "ArtMeshUpperL": 1.1,
+      "ArtMeshUpperR": 1.1,
+      "ArtMeshSeal": 5.7,
+      "ArtMeshSealEye1": 3.8,
+      "ArtMeshSealLid1": 3.7,
+      "ArtMeshSealEye2": 3.3,
+      "ArtMeshSealLid2": 3.2,
+      "ArtMeshPalm": 0.3,
+      "ArtMeshHugL": 0.2,
+      "ArtMeshPoint": 0.2,
+      "ArtMeshHugR": 0.1
+    }
+  },
+  "ParamBrowLX": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowL": 7.5
+    }
+  },
+  "ParamBrowRX": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowR": 7.5
+    }
+  },
+  "ParamBrowLAngle": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowL": 14.7
+    }
+  },
+  "ParamBrowRAngle": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowR": 14.4
+    }
+  },
+  "ParamBrowLForm": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowL": 9.4
+    }
+  },
+  "ParamBrowRForm": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowR": 9.4
+    }
+  },
+  "ParamBrowLSpring": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowL": 4.2
+    }
+  },
+  "ParamBrowRSpring": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshEyebrowR": 4.2
+    }
+  },
+  "ParamA": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 0.7,
+      "ArtMeshMouthOpen": 67.4
+    }
+  },
+  "ParamI": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 4.7,
+      "ArtMeshMouthOpen": 20.8
+    }
+  },
+  "ParamU": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 12.4,
+      "ArtMeshMouthOpen": 42
+    }
+  },
+  "ParamE": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 2.5,
+      "ArtMeshMouthOpen": 37.9
+    }
+  },
+  "ParamO": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 9.7,
+      "ArtMeshMouthOpen": 65.3
+    }
+  },
+  "ParamMouthX": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 18.5,
+      "ArtMeshMouthOpen": 18.9
+    }
+  },
+  "ParamMouthPuckerWiden": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 11,
+      "ArtMeshMouthOpen": 11.2
+    }
+  },
+  "ParamMouthShrug": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 9.4,
+      "ArtMeshMouthOpen": 17.9
+    }
+  },
+  "ParamMouthPressLipOpen": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 8,
+      "ArtMeshMouthOpen": 15.2
+    }
+  },
+  "ParamMouthFunnel": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 9.3,
+      "ArtMeshMouthOpen": 41.9
+    }
+  },
+  "ParamMouthCornerL": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 8.7,
+      "ArtMeshMouthOpen": 8.9
+    }
+  },
+  "ParamMouthCornerR": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 8.3,
+      "ArtMeshMouthOpen": 8.9
+    }
+  },
+  "ParamMouthPuckerWidenL": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 14.1,
+      "ArtMeshMouthOpen": 14.3
+    }
+  },
+  "ParamMouthPuckerWidenR": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 13.5,
+      "ArtMeshMouthOpen": 14.6
+    }
+  },
+  "ParamCheekPuff": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamJawOpen": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshMouthClose": 6.7,
+      "ArtMeshMouthOpen": 6.7
+    }
+  },
+  "ParamMouthSpring": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamBustY": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshTopwear": 15.1
+    }
+  },
+  "ParamBustX": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshTopwear": 15.6
+    }
+  },
+  "ParamArmLSwing": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshHandwearL": 63.1
+    }
+  },
+  "ParamArmRSwing": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshHandwearR": 63.2
+    }
+  },
+  "ParamCheek": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamGloom": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamHairFront11": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshFrontHair": 10.7
+    }
+  },
+  "ParamHairFront12": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamHairFront1Y": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamGestureL": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshHandwearL": 0,
+      "ArtMeshUpperL": 67.9,
+      "ArtMeshPalm": 593.8,
+      "ArtMeshHugL": 310.9
+    }
+  },
+  "ParamDesk": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshHandwearR": 0,
+      "ArtMeshHandwearL": 0,
+      "ArtMeshUpperL": 37,
+      "ArtMeshUpperR": 37,
+      "ArtMeshPalm": 312.6,
+      "ArtMeshHugL": 214.6,
+      "ArtMeshPoint": 402.4,
+      "ArtMeshHugR": 214.1
+    }
+  },
+  "ParamGestureR": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshHandwearR": 0,
+      "ArtMeshUpperR": 67.8,
+      "ArtMeshPoint": 578,
+      "ArtMeshHugR": 323.3
+    }
+  },
+  "ParamCuddle": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  },
+  "ParamSeal": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshSeal": 775.9,
+      "ArtMeshSealEye1": 774.3,
+      "ArtMeshSealLid1": 773.2,
+      "ArtMeshSealEye2": 764.4,
+      "ArtMeshSealLid2": 763.2
+    }
+  },
+  "ParamSealNod": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshSeal": 37.1,
+      "ArtMeshSealEye1": 33.8,
+      "ArtMeshSealLid1": 31.8,
+      "ArtMeshSealEye2": 23.6,
+      "ArtMeshSealLid2": 21.7
+    }
+  },
+  "ParamSealTail": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshSeal": 122.1
+    }
+  },
+  "ParamPat": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshSeal": 14.9,
+      "ArtMeshHugR": 91.9
+    }
+  },
+  "ParamSealBlink": {
+    "min": 0,
+    "max": 1,
+    "def": 0,
+    "changes": {
+      "ArtMeshSealEye1": 41.2,
+      "ArtMeshSealEye2": 41.2
+    }
+  },
+  "ParamWave": {
+    "min": -1,
+    "max": 1,
+    "def": 0,
+    "changes": {}
+  }
+}
